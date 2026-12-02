@@ -1,4 +1,4 @@
-# Data (participant-level; never commit)
+# --- Data (participant-level; never commit) ---
 InData/
 OutData/
 *.xlsx
@@ -8,7 +8,7 @@ OutData/
 *.RData
 *.rds
 
-# R / RStudio
+# --- R / RStudio ---
 .Rhistory
 .Rapp.history
 .RDataTmp
@@ -16,6 +16,6 @@ OutData/
 *.Rproj
 .Ruserdata
 
-# OS files
+# --- OS files ---
 .DS_Store
 Thumbs.db
