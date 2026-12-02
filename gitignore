@@ -1,0 +1,21 @@
+# Data (participant-level; never commit)
+InData/
+OutData/
+*.xlsx
+*.xls
+*.csv
+*.rda
+*.RData
+*.rds
+
+# R / RStudio
+.Rhistory
+.Rapp.history
+.RDataTmp
+.Rproj.user/
+*.Rproj
+.Ruserdata
+
+# OS files
+.DS_Store
+Thumbs.db
